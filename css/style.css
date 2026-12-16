@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background-image:
+        linear-gradient(
+            rgba(5, 12, 20, 0.55),
+            rgba(5, 12, 20, 0.80)
+        ),
+        url("../hogwarts.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #f5ead2;
+}
+
+.tela-inicial {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.tela-inicial h1 {
+    font-size: 75px;
+    letter-spacing: 12px;
+    color: #e4c77f;
+    text-shadow: 0 0 20px rgba(228, 199, 127, 0.5);
+}
+
+.tela-inicial h2 {
+    font-size: 25px;
+    letter-spacing: 8px;
+    color: #d4b66e;
+    margin-top: 10px;
+}
+
+.tela-inicial p {
+    font-size: 18px;
+    margin-top: 30px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 35px;
+    padding: 16px 40px;
+    background: #173b32;
+    border: 1px solid #d4b66e;
+    color: #f5ead2;
+    font-size: 16px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #285c49;
+    box-shadow: 0 0 20px #d4b66e;
+    transform: scale(1.05);
+}
+
+.rodape {
+    font-size: 13px !important;
+    color: #c5bda9;
+}
+
+
+/* TELA DA HISTÓRIA */
+
+.tela-historia {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    background: rgba(5, 12, 20, 0.75);
+}
+
+.tela-historia h2 {
+    color: #e4c77f;
+    font-size: 36px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.tela-historia p {
+    max-width: 650px;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.tela-historia .destaque {
+    color: #e4c77f;
+    font-style: italic;
+}
