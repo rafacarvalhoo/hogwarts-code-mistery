@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -76,7 +75,6 @@ button:hover {
     color: #c5bda9;
 }
 
-
 /* TELA DA HISTÓRIA */
 
 .tela-historia {
@@ -107,4 +105,354 @@ button:hover {
 .tela-historia .destaque {
     color: #e4c77f;
     font-style: italic;
+}
+
+/* TELA DE CRIAÇÃO DE PERSONAGEM */
+
+.tela-personagem {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(5, 12, 20, 0.88);
+}
+
+.tela-personagem h2 {
+    color: #e4c77f;
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.tela-personagem p {
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.campo-personagem {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.campo-personagem label {
+    color: #e4c77f;
+    margin-bottom: 8px;
+}
+
+.campo-personagem input,
+.campo-personagem select {
+    padding: 13px;
+    background: #101d27;
+    border: 1px solid #b99b55;
+    color: #f5ead2;
+    font-size: 15px;
+}
+
+.tela-personagem h3 {
+    color: #e4c77f;
+    letter-spacing: 4px;
+    margin: 20px 0;
+}
+
+.casas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 650px;
+}
+
+.casa-opcao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    height: 115px;
+    margin: 0;
+    padding: 12px;
+    font-size: 30px;
+    letter-spacing: 0;
+    border: 1px solid #b99b55;
+    background: #101d27;
+}
+
+.casa-opcao span {
+    font-size: 12px;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+.casa-opcao:hover {
+    background: #285c49;
+    transform: scale(1.05);
+}
+
+#confirmar-personagem {
+    margin-top: 35px;
+}
+
+.casa-opcao.selecionada {
+    background: #285c49;
+    border: 2px solid #e4c77f;
+    box-shadow: 0 0 18px rgba(228, 199, 127, 0.5);
+    transform: scale(1.05);
+}
+
+/* TELA DE BOAS-VINDAS */
+
+.tela-boas-vindas {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(5, 12, 20, 0.88);
+}
+
+.tela-boas-vindas h2 {
+    color: #e4c77f;
+    font-size: 38px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.tela-boas-vindas p {
+    max-width: 650px;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.tela-boas-vindas .destaque {
+    color: #e4c77f;
+    font-style: italic;
+}
+
+
+/* TELA DO SALÃO PRINCIPAL */
+
+.tela-salao {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 12, 20, 0.55),
+            rgba(5, 12, 20, 0.85)
+        ),
+        url("../imagens/salao-principal.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #f5ead2;
+}
+
+.tela-salao h2 {
+    color: #e4c77f;
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.tela-salao .narracao {
+    max-width: 700px;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* CONVERSA COM DUMBLEDORE */
+
+.conversa-dumbledore {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    max-width: 950px;
+    width: 100%;
+}
+
+.imagem-dumbledore {
+    width: 260px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #b99b55;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+.dialogo-dumbledore {
+    flex: 1;
+    padding: 30px;
+    background: rgba(5, 12, 20, 0.90);
+    border: 1px solid #b99b55;
+    line-height: 1.8;
+}
+
+.dialogo-dumbledore h3 {
+    color: #e4c77f;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.dialogo-dumbledore p {
+    margin-bottom: 15px;
+}
+
+.dialogo-dumbledore .destaque {
+    color: #e4c77f;
+    font-style: italic;
+}
+
+/* BOTÃO DA MISSÃO */
+
+#aceitar-missao {
+    margin-top: 35px;
+}
+
+/* AJUSTE PARA TELAS MENORES */
+
+@media (max-width: 700px) {
+
+    .conversa-dumbledore {
+        flex-direction: column;
+    }
+
+    .imagem-dumbledore {
+        width: 200px;
+        height: 250px;
+    }
+
+    .dialogo-dumbledore {
+        width: 100%;
+    }
+
+}
+
+
+/* TELA DO SALÃO PRINCIPAL */
+
+.tela-salao {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 12, 20, 0.55),
+            rgba(5, 12, 20, 0.85)
+        ),
+        url("../imagens/salao-principal.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #f5ead2;
+}
+
+.tela-salao h2 {
+    color: #e4c77f;
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.tela-salao .narracao {
+    max-width: 700px;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* CONVERSA COM DUMBLEDORE */
+
+.conversa-dumbledore {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    max-width: 950px;
+    width: 100%;
+}
+
+.imagem-dumbledore {
+    width: 260px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #b99b55;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+.dialogo-dumbledore {
+    flex: 1;
+    padding: 30px;
+    background: rgba(5, 12, 20, 0.90);
+    border: 1px solid #b99b55;
+    line-height: 1.8;
+}
+
+.dialogo-dumbledore h3 {
+    color: #e4c77f;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.dialogo-dumbledore p {
+    margin-bottom: 15px;
+}
+
+.dialogo-dumbledore .destaque {
+    color: #e4c77f;
+    font-style: italic;
+}
+
+/* BOTÃO DA MISSÃO */
+
+#aceitar-missao {
+    margin-top: 35px;
+}
+
+/* AJUSTE PARA TELAS MENORES */
+
+@media (max-width: 700px) {
+
+    .conversa-dumbledore {
+        flex-direction: column;
+    }
+
+    .imagem-dumbledore {
+        width: 200px;
+        height: 250px;
+    }
+
+    .dialogo-dumbledore {
+        width: 100%;
+    }
+
 }

@@ -50,6 +50,136 @@
 
     </main>
 
+
+<main class="tela-personagem" id="tela-personagem">
+
+    <h2>QUEM É VOCÊ?</h2>
+
+    <p>
+        Antes de começar sua jornada, precisamos conhecer você.
+        Crie seu personagem e descubra a qual casa pertence!
+    </p>
+
+    <div class="campo-personagem">
+        <label for="nome-personagem">Nome do personagem</label>
+        <input
+            type="text"
+            id="nome-personagem"
+            placeholder="Digite seu nome..."
+        >
+    </div>
+
+    <div class="campo-personagem">
+        <label for="aparencia-personagem">Estilo do uniforme</label>
+        <select id="aparencia-personagem">
+            <option value="Tradicional">Uniforme tradicional</option>
+            <option value="Elegante">Uniforme elegante</option>
+            <option value="Descontraído">Uniforme descontraído</option>
+        </select>
+    </div>
+
+    <h3>ESCOLHA SUA CASA</h3>
+
+    <div class="casas">
+
+        <button type="button" class="casa-opcao" data-casa="Grifinória">
+            🦁
+            <span>GRIFINÓRIA</span>
+        </button>
+
+        <button type="button" class="casa-opcao" data-casa="Sonserina">
+            🐍
+            <span>SONSERINA</span>
+        </button>
+
+        <button type="button" class="casa-opcao" data-casa="Corvinal">
+            🦅
+            <span>CORVINAL</span>
+        </button>
+
+        <button type="button" class="casa-opcao" data-casa="Lufa-Lufa">
+            🦡
+            <span>LUFA-LUFA</span>
+        </button>
+
+    </div>
+
+    <button type="button" id="confirmar-personagem">
+        CONFIRMAR PERSONAGEM
+    </button>
+
+</main>
+
+<main class="tela-boas-vindas" id="tela-boas-vindas">
+
+    <h2 id="mensagem-jogador"></h2>
+
+    <p>
+        Sua jornada em Hogwarts está prestes a começar.
+        Prepare-se para descobrir os segredos que ameaçam o castelo.
+    </p>
+
+    <p class="destaque">
+        O mistério espera por você.
+    </p>
+
+    <button id="iniciar-missao">
+        COMEÇAR MISSÃO
+    </button>
+
+</main>
+
+
+<!-- SALÃO PRINCIPAL -->
+
+<main class="tela-salao" id="tela-salao">
+
+    <h2>O SALÃO PRINCIPAL</h2>
+
+    <p class="narracao">
+        As enormes portas do Salão Principal se abrem.
+        Centenas de velas flutuam sobre as mesas,
+        enquanto os alunos conversam entre si.
+    </p>
+
+    <div class="conversa-dumbledore">
+
+        <img
+            src="imagens/dumbledore.webp"
+            alt="Professor Alvo Dumbledore"
+            class="imagem-dumbledore"
+        >
+
+        <div class="dialogo-dumbledore">
+
+            <h3>ALVO DUMBLEDORE</h3>
+
+            <p>
+                Seja bem-vindo a Hogwarts.
+                Receio que nossa escola esteja enfrentando
+                um problema bastante incomum.
+            </p>
+
+            <p>
+                Nossos registros mágicos estão desaparecendo,
+                e alguns feitiços já não funcionam como deveriam.
+                Precisamos descobrir o que está acontecendo.
+            </p>
+
+            <p class="destaque">
+                Conto com sua ajuda nesta investigação.
+            </p>
+
+        </div>
+
+    </div>
+
+    <button id="aceitar-missao">
+        ACEITAR MISSÃO
+    </button>
+
+</main>
+
     <script src="js/script.js"></script>
 </body>
 </html>
